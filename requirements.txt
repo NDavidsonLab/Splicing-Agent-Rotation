@@ -1,0 +1,61 @@
+# ============================================================
+# Splicing-Agent Rotation Project Requirements
+# ------------------------------------------------------------
+# These packages are sufficient to:
+#   - Generate benchmark_cases.csv
+#   - Run the Splicing-Agent notebook (v4)
+#
+# Tested with Python 3.10+
+# ============================================================
+
+# -------------------------
+# Core data handling
+# -------------------------
+# Used for parsing BioMart exports, building exon/CDS tables,
+# and writing benchmark + results files.
+pandas>=1.5
+numpy>=1.23
+requests>=2.28
+
+# -------------------------
+# Agentic framework
+# -------------------------
+langgraph>=0.0.30
+langchain>=0.1
+langchain-openai>=0.1
+langchain-community>=0.1
+
+# -------------------------
+# LangSmith (evaluation)
+# -------------------------
+langsmith>=0.1
+
+# -------------------------
+# LLM + environment
+# -------------------------
+openai>=1.0
+python-dotenv>=1.0
+
+# -------------------------
+# Tavily retrieval tool
+# -------------------------
+tavily-python>=0.3
+
+# -------------------------
+# Schema validation
+# -------------------------
+# Used for lightweight schema validation and structured outputs.
+# Pydantic v1 is required for compatibility with current LangChain APIs.
+pydantic>=1.10,<2.0
+
+# -------------------------
+# Notebook support
+# -------------------------
+jupyter
+ipykernel
+
+# -------------------------
+# Utilities
+# -------------------------
+tabulate>=0.9.0
+pypdf

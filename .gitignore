@@ -205,3 +205,48 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# requirments
+requirements
+
+# data
+data/
+
+# apps
+apps/
+/apps/biomni/
+/apps/snapgene/
+/apps/biomart-perl/
+
+# code
+/code/queries/         # biomart
+/code/outdated_code/   # not using
+/code/reference_code/  # natalie's code
+
+/code/ensembl_vocab.txt  # ensembl column definitions
+
+/code/splicing_agent_v3.ipynb  # current code
+/code/test_case.ipynb
+/code/test_case_with_agent.ipynb
+
+/code/make_benchmark_csv.py
+/code/make_test_case_benchmark_csv.py
+
+# --- local scratch / not for repo ---
+/code/ensembl_vocab.txt
+/code/make_test_case_benchmark.py
+/code/splicing_agent_v3.ipynb
+/code/test_case_with_agent.ipynb
+/code/outdated_code/
+/code/reference_code/
+code/failure_logger.py
+code/failure_logger.py
+code/failure_taxonomy.py
+code/langsmith_make_benchmark.py
+code/langsmith_run_experiment.py
+code/metrics.py
+code/prompts.py
+code/splicing_agent_langgraph.py
+code/splicing_agent_test_case.py
+code/mini_demo.py
+code/splicing_agent_langgraph_v2.py
